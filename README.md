@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Payload Gallery
 
-## Getting Started
+- A lab-safe red team payload management dashboard built with Next.js and Tailwind CSS.
 
-First, run the development server:
+- This project provides a visual, interactive web interface to organize, preview, and download lab-safe payloads (BAT, ZIP, etc.) for testing environments.
 
+- ⚠️ Warning: This project is for educational/lab use only. Do not use it on any system you do not own.
+
+## Features
+
+- Dark black-and-green theme (hacker lab aesthetic)
+- Responsive 3x3 grid layout for payloads
+- Download links for BAT, ZIP, or other lab payloads
+- Pagination with Next / Previous buttons
+- Warning banner for lab-safe usage
+- Mobile-friendly and fully responsive layout
+
+## Images
+
+![1](./app_pic/1.png)
+
+## Tech Stack
+
+- Frontend: Next.js 15, React, TypeScript
+- Styling: Tailwind CSS
+- Data: Static JSON API serving payload file info
+
+## Demo Link
+
+- demo link = [Payload Gallery]()
+
+## Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/n1cKar/payload-gallery-main.git
+cd payload-gallery-main
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open http://localhost:3000 in your browser.
 
-## Learn More
+## Usage
 
-To learn more about Next.js, take a look at the following resources:
+- Browse the payloads in the 3x3 grid
+- Use Next / Previous buttons to navigate pages
+- Click Download to save files to your machine
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Security Warning
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Only use this project in a controlled lab environment.
+- Do not execute these files on production or third-party systems.
+- Intended for educational and testing purposes only.
 
-## Deploy on Vercel
+## Contact 
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- For questions, suggestions, or feedback, reach out via email: [Nimash Mendis](emailto:nimash.mendis0202@gmail.com)
